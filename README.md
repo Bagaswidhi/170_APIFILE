@@ -16,3 +16,15 @@ PUT Komik
 DELETE Komik
 <img width="1042" height="1036" alt="image" src="https://github.com/user-attachments/assets/268cb04f-545a-4880-8bc4-7b06fae9e83f" />
 
+POST GENRE
+<img width="1036" height="995" alt="image" src="https://github.com/user-attachments/assets/36b7dd1c-46a5-48d1-be23-7cffc257a3af" />
+
+PUT GENRE
+<img width="1037" height="996" alt="image" src="https://github.com/user-attachments/assets/ee2ab4f2-929d-45d9-8397-68d0056c1941" />
+
+GET GENRE
+<img width="1047" height="995" alt="image" src="https://github.com/user-attachments/assets/dcb324c1-89b9-430f-add4-1315f1538343" />
+
+DELETE GENRE
+<img width="1038" height="995" alt="image" src="https://github.com/user-attachments/assets/f01800d8-f62e-47b7-afc9-955376d46b30" />
+
