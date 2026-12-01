@@ -28,3 +28,5 @@ GET GENRE
 DELETE GENRE
 <img width="1038" height="995" alt="image" src="https://github.com/user-attachments/assets/f01800d8-f62e-47b7-afc9-955376d46b30" />
 
+POST Komik with Image
+<img width="1043" height="996" alt="image" src="https://github.com/user-attachments/assets/8d514f18-1f3b-49af-81ca-d36f1af875a5" />
