@@ -9,3 +9,10 @@ POST Komik
 
 GET Komik
 <img width="1042" height="1036" alt="WhatsApp Image 2026-12-01 at 14 54 18" src="https://github.com/user-attachments/assets/9484c8c3-bc06-4228-8b6a-814cc539975c" />
+
+PUT Komik
+<img width="1037" height="997" alt="image" src="https://github.com/user-attachments/assets/1db2fa09-632f-46d6-8ddc-a5f814b20a8a" />
+
+DELETE Komik
+<img width="1042" height="1036" alt="image" src="https://github.com/user-attachments/assets/268cb04f-545a-4880-8bc4-7b06fae9e83f" />
+
