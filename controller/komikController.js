@@ -26,3 +26,49 @@ async function getAll(req, res) {
     }
 }
 
+async function create(req, res) {
+    try {
+        const { judul, sinopsis, tahun_terbit, penulis_id, genre_ids } = req.body;
+        const penulis = await Penulis.findByPk(penulis_id);
+        if (!penulis) {
+            return res.status(404).json({ message: "Penulis tidak ditemukan" });
+        }
+
+        const gambar = req.file ? req.file.filename : null;
+        const komik = await Komik.create({
+            judul,
+            sinopsis,
+            tahun_terbit,
+            penulis_id,
+            gambar
+        });
+
+        if (genre_ids) {
+            const parsedGenres = Array.isArray(genre_ids) ? genre_ids : JSON.parse(genre_ids);
+            const genres = await Genre.findAll({ where: { id: parsedGenres } });
+            await komik.setGenre(genres);
+        }
+
+        const result = await Komik.findByPk(komik.id, {
+            include: [
+                {
+                    model: Penulis,
+                    as: "penulis",
+                    attributes: ["id", "nama", "email"]
+                },
+                {
+                    model: Genre,
+                    as: "genre",
+                    through: { attributes: [] },
+                }
+            ]
+        });
+
+        return res.status(201).json({
+            message: "Komik berhasil dibuat",
+            data: result
+        });
+    } catch (error) {
+        return res.status(500).json({ message: error.message });
+    }
+}
